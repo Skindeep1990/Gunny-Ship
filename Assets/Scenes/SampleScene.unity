@@ -588,6 +588,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   controlSpeed: 50
   xClampRange: 35
+  yClampRange: 25
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
