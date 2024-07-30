@@ -586,6 +586,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3cf29ad10125aaf46bbc88ca108f923c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  controlSpeed: 50
+  xClampRange: 35
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
