@@ -882,6 +882,18 @@ PrefabInstance:
       propertyPath: destroyedVFX
       value: 
       objectReference: {fileID: 5787081613940975357, guid: 04fe05766dfe34046b4e8283b23a7c8b, type: 3}
+    - target: {fileID: 5604022953190863841, guid: 48a833e69091751478c7ec4a24d8b553, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5604022953190863841, guid: 48a833e69091751478c7ec4a24d8b553, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5604022953190863841, guid: 48a833e69091751478c7ec4a24d8b553, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -19.2
+      objectReference: {fileID: 0}
     - target: {fileID: 7936466774525489889, guid: 48a833e69091751478c7ec4a24d8b553, type: 3}
       propertyPath: m_LocalPosition.x
       value: 291.4
