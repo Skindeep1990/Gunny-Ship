@@ -10,7 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1130170444430322947, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
       propertyPath: m_Name
-      value: Enemy 1
+      value: Grasshopper
+      objectReference: {fileID: 0}
+    - target: {fileID: 1987892253109915671, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
+      propertyPath: hitPoints
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4203252598053277133, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
       propertyPath: m_LocalPosition.x
