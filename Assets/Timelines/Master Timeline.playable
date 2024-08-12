@@ -40,29 +40,6 @@ MonoBehaviour:
   m_Retroactive: 0
   m_EmitOnce: 0
   m_Asset: {fileID: 11400000, guid: 444e031e83ed1cb4ebd74a2675f920c8, type: 2}
---- !u!114 &-7781761596645594101
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2a16748d9461eae46a725db9776d5390, type: 3}
-  m_Name: Markers
-  m_EditorClassIdentifier: 
-  m_Version: 3
-  m_AnimClip: {fileID: 0}
-  m_Locked: 0
-  m_Muted: 0
-  m_CustomPlayableFullTypename: 
-  m_Curves: {fileID: 0}
-  m_Parent: {fileID: 11400000}
-  m_Children: []
-  m_Clips: []
-  m_Markers:
-    m_Objects: []
 --- !u!114 &-7368284771547291217
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -295,7 +272,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: {x: 0, y: -0.0000038146973, z: 0}
+        value: {x: 0, y: 43.94054, z: 0}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -304,25 +281,25 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 1
-        value: {x: 0, y: 21.768223, z: 0}
-        inSlope: {x: 0, y: 12.289409, z: 0}
-        outSlope: {x: 0, y: 12.289409, z: 0}
+        value: {x: 0, y: 65.70877, z: 0}
+        inSlope: {x: 0, y: 12.289407, z: 0}
+        outSlope: {x: 0, y: 12.289407, z: 0}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 3
-        value: {x: -0.043411255, y: 36.86822, z: 61.936157}
-        inSlope: {x: 0, y: 4.343193, z: 35.478806}
-        outSlope: {x: 0, y: 4.343193, z: 35.478806}
+        value: {x: -0.043411255, y: 80.80876, z: 61.936157}
+        inSlope: {x: 0, y: 4.3432007, z: 35.478806}
+        outSlope: {x: 0, y: 4.3432007, z: 35.478806}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 5
-        value: {x: 67.68793, y: 41.211414, z: 141.91522}
+        value: {x: 67.68793, y: 85.15196, z: 141.91522}
         inSlope: {x: 44.3749, y: 0, z: 12.201886}
         outSlope: {x: 44.3749, y: 0, z: 12.201886}
         tangentMode: 0
@@ -331,7 +308,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 7.65
-        value: {x: 206.29988, y: 0.46821976, z: 156.09991}
+        value: {x: 206.29988, y: 44.408764, z: 156.09991}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -340,16 +317,16 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 11.216666
-        value: {x: 164.20018, y: 19.46822, z: -187.18951}
-        inSlope: {x: -27.088278, y: 5.308311, z: -29.911797}
-        outSlope: {x: -27.088278, y: 5.308311, z: -29.911797}
+        value: {x: 164.20018, y: 63.408764, z: -187.18951}
+        inSlope: {x: -27.088278, y: 5.3083115, z: -29.911797}
+        outSlope: {x: -27.088278, y: 5.3083115, z: -29.911797}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 13.866667
-        value: {x: -68.03865, y: 33.46822, z: -233.67744}
+        value: {x: -68.03865, y: 77.40877, z: -233.67744}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -491,7 +468,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -0.0000038146973
+        value: 43.94054
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -500,25 +477,25 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 1
-        value: 21.768223
-        inSlope: 12.289409
-        outSlope: 12.289409
+        value: 65.70877
+        inSlope: 12.289407
+        outSlope: 12.289407
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 3
-        value: 36.86822
-        inSlope: 4.343193
-        outSlope: 4.343193
+        value: 80.80876
+        inSlope: 4.3432007
+        outSlope: 4.3432007
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 5
-        value: 41.211414
+        value: 85.15196
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -527,7 +504,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 7.65
-        value: 0.46821976
+        value: 44.408764
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -536,16 +513,16 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 11.216666
-        value: 19.46822
-        inSlope: 5.308311
-        outSlope: 5.308311
+        value: 63.408764
+        inSlope: 5.3083115
+        outSlope: 5.3083115
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 13.866667
-        value: 33.46822
+        value: 77.40877
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -2350,7 +2327,7 @@ MonoBehaviour:
     m_Framerate: 60
     m_ScenePreview: 1
   m_DurationMode: 0
-  m_MarkerTrack: {fileID: -7781761596645594101}
+  m_MarkerTrack: {fileID: 3370454978764962694}
 --- !u!114 &109106091883239555
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -2496,6 +2473,29 @@ MonoBehaviour:
   active: 1
   postPlayback: 2
   directorOnClipEnd: 0
+--- !u!114 &3370454978764962694
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a16748d9461eae46a725db9776d5390, type: 3}
+  m_Name: Markers
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips: []
+  m_Markers:
+    m_Objects: []
 --- !u!114 &3830603994879284802
 MonoBehaviour:
   m_ObjectHideFlags: 1
