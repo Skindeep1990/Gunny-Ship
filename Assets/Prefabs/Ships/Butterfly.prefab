@@ -14,11 +14,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1987892253109915671, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
       propertyPath: hitPoints
-      value: 6
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1987892253109915671, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
       propertyPath: scoreValue
-      value: 50
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 4203252598053277133, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
       propertyPath: m_LocalScale.x
@@ -86,7 +86,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6875461833982056444, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
       propertyPath: m_Center.y
-      value: 9.24
+      value: 1.6
       objectReference: {fileID: 0}
     - target: {fileID: 6875461833982056444, guid: 4ce2a624a3a8b7047834e61a3b55262c, type: 3}
       propertyPath: m_Center.z
@@ -132,7 +132,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4124c948b41a0174fa3cc6ed98710e7f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.5198
+      value: -5.7
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4124c948b41a0174fa3cc6ed98710e7f, type: 3}
       propertyPath: m_LocalPosition.z
